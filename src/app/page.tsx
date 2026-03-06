@@ -77,35 +77,103 @@ export default function Home() {
           {/* Blurred/locked document preview */}
           <div className="w-full max-w-3xl mx-auto bg-white shadow-lg min-h-full relative">
             {/* Document content - blurred */}
-            <div className="p-16 filter blur-sm select-none pointer-events-none">
-              <div className="mb-8">
-                <div className="h-8 bg-gray-200 rounded w-3/4 mb-4"></div>
-                <div className="h-4 bg-gray-100 rounded w-full mb-2"></div>
-                <div className="h-4 bg-gray-100 rounded w-5/6 mb-2"></div>
-                <div className="h-4 bg-gray-100 rounded w-4/5 mb-2"></div>
-                <div className="h-4 bg-gray-100 rounded w-full mb-2"></div>
-                <div className="h-4 bg-gray-100 rounded w-3/4 mb-2"></div>
+            <div className="p-16 filter blur-sm select-none pointer-events-none" style={{fontFamily: "Arial, sans-serif"}}>
+              {/* Header */}
+              <div className="mb-8 text-center border-b border-gray-300 pb-6">
+                <div className="text-xs text-gray-400 uppercase tracking-widest mb-2">CONFIDENTIAL</div>
+                <h1 className="text-2xl font-bold text-gray-900 mb-1">Allied Wells Corporation</h1>
+                <h2 className="text-lg font-semibold text-gray-700 mb-2">Q4 2024 Financial Summary Report</h2>
+                <div className="text-sm text-gray-500">Prepared by: Finance Department &nbsp;|&nbsp; Date: December 31, 2024</div>
+                <div className="text-sm text-gray-500">Document ID: AWC-FIN-2024-Q4-0047</div>
               </div>
+
+              {/* Executive Summary */}
               <div className="mb-6">
-                <div className="h-5 bg-gray-200 rounded w-1/2 mb-3"></div>
-                <div className="h-4 bg-gray-100 rounded w-full mb-2"></div>
-                <div className="h-4 bg-gray-100 rounded w-5/6 mb-2"></div>
-                <div className="h-4 bg-gray-100 rounded w-full mb-2"></div>
-                <div className="h-4 bg-gray-100 rounded w-2/3 mb-2"></div>
+                <h3 className="text-base font-bold text-gray-800 mb-2 uppercase tracking-wide">1. Executive Summary</h3>
+                <p className="text-sm text-gray-700 leading-relaxed mb-2">
+                  Allied Wells Corporation achieved record revenue of $142.7 million in Q4 2024, representing a 23.4% year-over-year increase. Net income reached $18.3 million, driven by strong performance across all business segments and continued operational efficiency improvements.
+                </p>
+                <p className="text-sm text-gray-700 leading-relaxed">
+                  The company successfully completed the acquisition of Meridian Drilling Services in October 2024, contributing $12.1 million in incremental revenue for the quarter. Integration costs of $2.4 million were recognized as one-time charges.
+                </p>
               </div>
+
+              {/* Financial Highlights Table */}
               <div className="mb-6">
-                <div className="h-5 bg-gray-200 rounded w-2/5 mb-3"></div>
-                <div className="h-4 bg-gray-100 rounded w-full mb-2"></div>
-                <div className="h-4 bg-gray-100 rounded w-4/5 mb-2"></div>
-                <div className="h-4 bg-gray-100 rounded w-full mb-2"></div>
-                <div className="h-4 bg-gray-100 rounded w-3/5 mb-2"></div>
-                <div className="h-4 bg-gray-100 rounded w-full mb-2"></div>
+                <h3 className="text-base font-bold text-gray-800 mb-3 uppercase tracking-wide">2. Financial Highlights</h3>
+                <table className="w-full text-sm border-collapse mb-3">
+                  <thead>
+                    <tr className="bg-gray-100">
+                      <th className="border border-gray-300 px-3 py-2 text-left font-semibold text-gray-700">Metric</th>
+                      <th className="border border-gray-300 px-3 py-2 text-right font-semibold text-gray-700">Q4 2024</th>
+                      <th className="border border-gray-300 px-3 py-2 text-right font-semibold text-gray-700">Q4 2023</th>
+                      <th className="border border-gray-300 px-3 py-2 text-right font-semibold text-gray-700">Change</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td className="border border-gray-300 px-3 py-2 text-gray-700">Total Revenue</td>
+                      <td className="border border-gray-300 px-3 py-2 text-right text-gray-700">$142.7M</td>
+                      <td className="border border-gray-300 px-3 py-2 text-right text-gray-700">$115.6M</td>
+                      <td className="border border-gray-300 px-3 py-2 text-right text-green-700 font-medium">+23.4%</td>
+                    </tr>
+                    <tr className="bg-gray-50">
+                      <td className="border border-gray-300 px-3 py-2 text-gray-700">Gross Profit</td>
+                      <td className="border border-gray-300 px-3 py-2 text-right text-gray-700">$54.2M</td>
+                      <td className="border border-gray-300 px-3 py-2 text-right text-gray-700">$41.8M</td>
+                      <td className="border border-gray-300 px-3 py-2 text-right text-green-700 font-medium">+29.7%</td>
+                    </tr>
+                    <tr>
+                      <td className="border border-gray-300 px-3 py-2 text-gray-700">Net Income</td>
+                      <td className="border border-gray-300 px-3 py-2 text-right text-gray-700">$18.3M</td>
+                      <td className="border border-gray-300 px-3 py-2 text-right text-gray-700">$13.1M</td>
+                      <td className="border border-gray-300 px-3 py-2 text-right text-green-700 font-medium">+39.7%</td>
+                    </tr>
+                    <tr className="bg-gray-50">
+                      <td className="border border-gray-300 px-3 py-2 text-gray-700">EBITDA</td>
+                      <td className="border border-gray-300 px-3 py-2 text-right text-gray-700">$28.9M</td>
+                      <td className="border border-gray-300 px-3 py-2 text-right text-gray-700">$21.4M</td>
+                      <td className="border border-gray-300 px-3 py-2 text-right text-green-700 font-medium">+35.0%</td>
+                    </tr>
+                    <tr>
+                      <td className="border border-gray-300 px-3 py-2 text-gray-700">EPS (Diluted)</td>
+                      <td className="border border-gray-300 px-3 py-2 text-right text-gray-700">$1.47</td>
+                      <td className="border border-gray-300 px-3 py-2 text-right text-gray-700">$1.05</td>
+                      <td className="border border-gray-300 px-3 py-2 text-right text-green-700 font-medium">+40.0%</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
+
+              {/* Segment Performance */}
               <div className="mb-6">
-                <div className="h-4 bg-gray-100 rounded w-full mb-2"></div>
-                <div className="h-4 bg-gray-100 rounded w-5/6 mb-2"></div>
-                <div className="h-4 bg-gray-100 rounded w-full mb-2"></div>
-                <div className="h-4 bg-gray-100 rounded w-4/5 mb-2"></div>
+                <h3 className="text-base font-bold text-gray-800 mb-2 uppercase tracking-wide">3. Segment Performance</h3>
+                <p className="text-sm text-gray-700 leading-relaxed mb-2">
+                  <strong>Drilling Services</strong> — Revenue of $89.4M (+18.2% YoY). Utilization rates improved to 87% from 79% in the prior year period. Day rates averaged $24,800, up from $22,100 in Q4 2023.
+                </p>
+                <p className="text-sm text-gray-700 leading-relaxed mb-2">
+                  <strong>Well Completion</strong> — Revenue of $31.2M (+31.6% YoY). Benefited from increased completion activity in the Permian Basin and Eagle Ford shale plays. Backlog stands at $67.3M entering Q1 2025.
+                </p>
+                <p className="text-sm text-gray-700 leading-relaxed">
+                  <strong>Production Services</strong> — Revenue of $22.1M (+28.5% YoY). Expanded chemical treatment services contributed $4.8M in new revenue. Operating margin improved 340 basis points to 19.2%.
+                </p>
+              </div>
+
+              {/* Outlook */}
+              <div className="mb-6">
+                <h3 className="text-base font-bold text-gray-800 mb-2 uppercase tracking-wide">4. 2025 Outlook</h3>
+                <p className="text-sm text-gray-700 leading-relaxed mb-2">
+                  Management provides full-year 2025 guidance of $560–580M in revenue and $68–74M in EBITDA. Capital expenditures are expected to be $45–50M, primarily for fleet upgrades and technology investments.
+                </p>
+                <p className="text-sm text-gray-700 leading-relaxed">
+                  The Board of Directors approved a quarterly dividend of $0.18 per share, payable February 14, 2025 to shareholders of record as of January 31, 2025. This represents a 12.5% increase from the prior quarterly dividend.
+                </p>
+              </div>
+
+              {/* Footer */}
+              <div className="mt-8 pt-4 border-t border-gray-300 text-xs text-gray-400 flex justify-between">
+                <span>Allied Wells Corporation — Confidential</span>
+                <span>Page 1 of 8</span>
               </div>
             </div>
 
