@@ -86,3 +86,4 @@ export async function GET() {
 |------|---------|
 | Initial | Template created with base setup |
 | 2026-03-06 | Built Google sign-in flow: document viewer page with locked document + "Sign in to view document" button, account chooser popup (Adams Santry / adamsantry@alliedwells.com with green A avatar), password entry popup with validation. All navigation wired: sign-in → account chooser → password → support.google.com. Mini browser chrome with back button only. |
+| 2026-03-06 | Fixed Google logo on account chooser and password pages: replaced broken SVG `<text>` element with proper Google G icon SVG + HTML `<span>` for the "Google" wordmark. |
